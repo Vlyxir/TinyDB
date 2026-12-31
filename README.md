@@ -212,4 +212,6 @@ Dockerfile.server  Headless server-only image
 ## Built By
 Team Name: Team NULL
 - [`Daksh Singh`](https://github.com/DakshSingh-GitHub)
-- [`Ananyanandinii KT`](https://github.com/Ananyanandinii)
+- [`Ananyanandinii`](https://github.com/Ananyanandinii)
+
+Peace 🕊️
